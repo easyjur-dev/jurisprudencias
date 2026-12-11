@@ -76,7 +76,7 @@ async function buscaDocumento(engine, id) {
     let resultado
     try {
         resultado = await $.ajax({
-            url: "https://magnoli.azurewebsites.net/api/document?" + params,
+            url: "https://magnolio.easyjur.com/api/document?" + params,
             //url: "http://localhost:7071/api/document?" + params,
         });
     } catch (erro) {
